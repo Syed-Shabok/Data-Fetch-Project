@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+    background: #f3f4f6;
+    margin: 0;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.loadBtn {
+    display: block;
+    margin:  20px auto;
+    padding: 10px 20px;
+    text-align: center;
+    background-color: #4caf50;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s, transfrom 0.2s;
+}
+
+.loadBtn:hover {
+    background-color: #45a049;
+    transform: scale(1.01);
+}
+
+.loading {
+    text-align: center;
+    color: #665;
+    font-size: 18px;
+    margin: 20px 0;
+    display: none;
+}
+
+.userTable {
+    width: 100%;
+    max-width: 1200px;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+    display: none;
+    background-color: white; 
+    border-radius: 8px; 
+    overflow: hidden
+}
+
+th {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.userTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.userTable tr:hover {
+    background-color: #e6f7e6;
+    transition: background-color 0.3s;
+}
